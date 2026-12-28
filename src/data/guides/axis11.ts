@@ -13,7 +13,9 @@ export const GUIDES_AXIS_11: Record<string, StudyGuide> = {
       'Efeitos da imobilidade: perda de massa e força muscular, atelectasia, pneumonia, trombose venosa, lesão por pressão, contraturas, hipotensão ortostática, delirium e perda de independência. O posicionamento terapêutico (cabeceira elevada, mudanças de decúbito, sedestação) previne parte desses efeitos e melhora a relação V/Q.',
       'Fraqueza adquirida na UTI: fraqueza difusa e simétrica, sem outra causa além da doença crítica, com predomínio nos membros e nos músculos respiratórios e face geralmente poupada. O diagnóstico clínico usa a soma do **MRC** (`0 a 60`), com valor `< 48`. O teste é voluntário: exige paciente acordado e cooperativo. Fatores associados: sepse, inflamação, imobilidade, hiperglicemia e ventilação prolongada.',
       'Mobilização precoce: progride do exercício passivo ou ativo no leito para sedestação à beira do leito, ortostatismo, poltrona e marcha. Tubo orotraqueal, ventilador e cateteres **não** são contraindicações isoladas. O consenso de Hodgson et al. (2014) considera seguros `FiO2 < 60%`, `SpO2 > 90%` e `FR < 30 irpm`, se não houver outra contraindicação. Com vasopressor, não houve consenso sobre uma dose-limite: pesa a tendência (dose em elevação pede cautela).',
+      'Paciente pediátrico e neonatal: a via aérea é estreita, as costelas são mais **horizontais**, a caixa torácica é complacente e a reserva é pequena. Por isso a fadiga vem cedo. Sinais de desconforto: batimento de asa nasal, gemência, tiragem e balanço da cabeça. No recém-nascido, sobretudo o prematuro, a conduta segue o **manuseio mínimo**, com cuidados agrupados e atenção a dor e temperatura.',
       'Protocolo da SES-DF para urgência e emergência de adultos (Portaria SES-DF nº 161/2018): avaliação de todo paciente admitido em **até 24 horas**, prioridades por cores e mobilização em **cinco níveis**, do paciente inconsciente (nível 1) à deambulação assistida (nível 5). Pacientes sem comprometimento funcional na avaliação diária ficam fora do protocolo.',
+      'Protocolo da SES-DF para urgência e emergência **pediátrica** (Portaria SES-DF nº 56/2025): a **cinesioterapia** é atribuição exclusiva. São **compartilhadas** a ventilação invasiva e não invasiva, o desmame e a extubação, a oxigenoterapia, a vigilância do cuff, o transporte e a montagem e o teste do ventilador. **Não são** atribuições a nebulização em ventilação mecânica, a troca de cânula, a decanulação e a coleta de aspirado traqueal.',
       'Protocolo da SES-DF para enfermarias (Portaria SES-DF nº 29/2016): o paciente pode ser admitido **diretamente pelo fisioterapeuta** ou encaminhado por outro profissional. Entram alterações cardiorrespiratórias e neuromusculoesqueléticas, pré e pós-operatório e queimados. Todo internado na unidade de queimados é admitido **automaticamente**. A exclusão é a **instabilidade hemodinâmica**, com reavaliação periódica: a interrupção é momentânea.',
       'Limites de atuação citados no protocolo de urgência (Acórdãos COFFITO de 2016): a aspiração traqueal cabe ao fisioterapeuta quando a considerar necessária, logo após a sua conduta (nº 474). **Não** são atribuições dele a decanulação e a troca da cânula de traqueostomia (nº 475), a montagem ou a troca de circuitos do ventilador (nº 473) e a coleta isolada de secreção traqueal para cultura (nº 477).',
       'Alta hospitalar: o planejamento começa na admissão. Inclui avaliar a função atual e a prévia, treinar paciente e cuidador, prever equipamentos (oxigênio, órtese, cadeira), orientar por escrito e encaminhar para a rede (atenção primária, ambulatório ou atenção domiciliar).',
@@ -30,12 +32,15 @@ export const GUIDES_AXIS_11: Record<string, StudyGuide> = {
       'SES-DF, enfermarias, indicadores: mobilização precoce, meta > 70% | insucesso da VNI, meta < 30% | funcionalidade pela FSS-ICU e força pelo MRC, na admissão e na alta',
       'SES-DF, urgência adulto: monitorização em intervalos de no máximo 6 horas e após qualquer troca de parâmetro ventilatório | adesivo azul no quadro = paciente em VNI',
       'SES-DF, indicadores: sucesso do desmame (sem reintubação em 48 h), meta > 80% | extubação não planejada, meta < 5%',
+      'SES-DF, urgência pediátrica: no mínimo 1 fisioterapeuta para cada 10 leitos ou fração (sala vermelha e retaguarda) | passagem de plantão à beira do leito',
+      'Silverman-Andersen (recém-nascido): 5 sinais, de 0 a 2 | total de 0 (sem desconforto) a 10 (desconforto grave)',
     ],
     examTraps: [
       'Estar em ventilação mecânica **não** contraindica, por si só, a mobilização. O que contraindica é a instabilidade.',
       'O MRC **não** pode ser aplicado em paciente sedado ou que não obedece a comandos.',
       'Sonolência e queda da FR em paciente que estava taquipneico indicam **fadiga e hipercapnia**, e não melhora.',
       'No protocolo da SES-DF, paciente em ventilação invasiva pode ser prioridade I ou II, conforme a condição clínica. A ventilação, sozinha, não define a cor.',
+      'Montagem do ventilador: no manual **pediátrico** da SES-DF é atividade compartilhada. No protocolo de **adultos**, a montagem de circuitos não é atribuição do fisioterapeuta.',
     ],
     keyTerms: [
       'Fraqueza adquirida na UTI: fraqueza simétrica ligada à doença crítica, com soma do MRC abaixo de 48.',
@@ -80,6 +85,7 @@ export const GUIDES_AXIS_11: Record<string, StudyGuide> = {
       'A pressão de suporte cicla por **fluxo**, e a pressão controlada, por **tempo**. A banca costuma trocar os dois.',
       'VNI **preventiva** após a extubação, em paciente de risco, é indicada. VNI de **resgate** para adiar a reintubação, não.',
       'A máscara de Venturi é sistema de **alto fluxo**, embora não seja a cânula nasal de alto fluxo.',
+      'Na **DPOC** com risco de hipercapnia, buscar SpO2 perto de 100% pode agravar a retenção de CO2, sobretudo por piora da relação V/Q e pelo efeito Haldane. O alvo é de `88% a 92%`.',
     ],
     keyTerms: [
       'PEEP: pressão positiva mantida ao final da expiração',
