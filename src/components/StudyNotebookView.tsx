@@ -258,7 +258,7 @@ export function StudyNotebookView({
             {guide.technicalReference && guide.technicalReference.length > 0 && (
               <div className="pt-4 border-t border-slate-200 dark:border-slate-800">
                 <h2 className="text-xs font-semibold uppercase tracking-wider text-sky-600 dark:text-sky-400 mb-2">
-                  Comandos, Portas e Parâmetros de Referência
+                  Valores e classificações de referência
                 </h2>
                 <div className="space-y-1.5 rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 p-3.5">
                   {guide.technicalReference.map((refLine, idx) => (
