@@ -15,7 +15,7 @@ export function getStudyGuideForItem(itemId: string): StudyGuide {
   return {
     itemId,
     highYieldSummary: [
-      item ? `Caderno ainda não escrito. Tópicos do edital: ${item.literalText}.` : 'Item não localizado no edital.',
+      item ? 'Caderno ainda não escrito.' : 'Item não localizado no edital.',
     ],
     examTraps: [],
     keyTerms: item?.keywords ?? [],
