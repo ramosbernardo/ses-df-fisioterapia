@@ -1,0 +1,23 @@
+import { EDITAL_ITEM_MAP } from './edital';
+import { GUIDES_AXIS_11 } from './guides/axis11';
+import { StudyGuide } from '../types/edital';
+
+// Para incluir um eixo: crie src/data/guides/axisN.ts e espalhe-o aqui.
+export const ALL_STUDY_GUIDES: Readonly<Record<string, StudyGuide>> = Object.freeze({
+  ...GUIDES_AXIS_11,
+});
+
+export function getStudyGuideForItem(itemId: string): StudyGuide {
+  const curated = ALL_STUDY_GUIDES[itemId];
+  if (curated) return curated;
+
+  const item = EDITAL_ITEM_MAP[itemId];
+  return {
+    itemId,
+    highYieldSummary: [
+      item ? `Caderno ainda não escrito. Tópicos do edital: ${item.literalText}.` : 'Item não localizado no edital.',
+    ],
+    examTraps: [],
+    keyTerms: item?.keywords ?? [],
+  };
+}
