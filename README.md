@@ -21,7 +21,7 @@ Dados reunidos em 28/12/2026 a partir de portais de concursos. Confirme na [pág
 
 ## O que já tem
 
-- 14 eixos e 57 tópicos do edital, **em síntese** (não é o texto literal)
+- 14 eixos e 57 tópicos, com nome curto e o **texto literal** do edital
 - 56 itens inéditos comentados, um por tópico das objetivas
 - 2 temas de discursiva com espelho
 - 1 caderno-modelo (item 11.2, suporte ventilatório)

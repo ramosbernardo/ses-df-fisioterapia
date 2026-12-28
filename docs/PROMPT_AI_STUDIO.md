@@ -2,9 +2,11 @@
 
 Use um por vez e confira o resultado antes de passar ao próximo.
 
-## 1. Edital literal (anexe o PDF oficial)
+## 1. Edital literal (já feito)
 
-> Leia o AGENTS.md. No PDF anexo, localize os conhecimentos gerais (item 17.2.2) e os conhecimentos específicos do Cargo 17: Fisioterapeuta. Em `src/data/edital.ts`, troque a síntese de cada tópico pelo texto literal do edital, sem mudar os IDs nem a ordem. Liste à parte qualquer tópico do PDF que não exista no arquivo, sem incluí-lo ainda. Depois, atualize `version` e remova os avisos de que o texto é uma síntese.
+Cada item de `src/data/edital.ts` tem nome curto, texto literal do edital e palavras-chave. Se sair uma retificação, use:
+
+> Leia o AGENTS.md. No PDF anexo está a retificação do edital. Em `src/data/edital.ts`, corrija só o texto literal (segundo campo) dos itens alterados, sem mudar os IDs nem a ordem. Liste à parte qualquer tópico novo, sem incluí-lo ainda.
 
 ## 2. Cadernos (um eixo por vez)
 

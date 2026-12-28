@@ -64,7 +64,7 @@ export function StudyNotebookView({
       if (!q) return true;
       const ax = EDITAL_AXIS_MAP[item.axisId];
       const hay = normalizeSearchText(
-        [item.id, item.literalText, ax?.literalTitle ?? '', ...item.keywords].join(' ')
+        [item.id, item.title, item.literalText, ax?.literalTitle ?? '', ...item.keywords].join(' ')
       );
       return hay.includes(q);
     });
@@ -168,7 +168,7 @@ export function StudyNotebookView({
                         : 'text-slate-800 dark:text-slate-200'
                     }`}
                   >
-                    {item.literalText}
+                    {item.title}
                   </div>
                 </button>
               );
@@ -189,8 +189,11 @@ export function StudyNotebookView({
                 <span className="font-mono tabular-nums">Item {selectedItem.id}</span>
               </div>
               <h1 className="font-display text-xl font-bold text-slate-900 dark:text-slate-100 text-balance">
-                {selectedItem.literalText}
+                {selectedItem.title}
               </h1>
+              <p className="text-sm leading-relaxed text-slate-600 dark:text-slate-400">
+                <span className="font-semibold">Texto do edital:</span> {selectedItem.literalText}
+              </p>
             </div>
 
             <div className="flex flex-wrap items-center gap-2 shrink-0">
@@ -349,7 +352,7 @@ export function StudyNotebookView({
                 Anotações Pessoais
               </h2>
               <p className="text-xs text-slate-500 dark:text-slate-400">
-                Salvo localmente para o item {selectedItem.id} ({selectedItem.literalText})
+                Salvo localmente para o item {selectedItem.id} ({selectedItem.title})
               </p>
             </div>
             <button
@@ -376,7 +379,7 @@ export function StudyNotebookView({
             value={draftNote}
             onChange={(e) => setDraftNote(e.target.value)}
             onBlur={() => onChangeNote(selectedItem.id, draftNote)}
-            placeholder="Registre comandos, portas, exceções de legislação ou resumos de questões erradas sobre este item exato do edital..."
+            placeholder="Registre dúvidas, artigos de lei, valores de referência ou resumos de questões erradas sobre este item exato do edital..."
             className="w-full p-3.5 text-sm rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-sky-500"
           />
         </section>

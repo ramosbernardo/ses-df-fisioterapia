@@ -125,7 +125,7 @@ export function EditalTreeView({
               if (axisMatches) return true;
 
               const hay = normalizeSearchText(
-                [item.id, item.literalText, section.literalText, ...item.keywords].join(' ')
+                [item.id, item.title, item.literalText, section.literalText, ...item.keywords].join(' ')
               );
               return hay.includes(normalizedQuery);
             });
@@ -189,7 +189,7 @@ export function EditalTreeView({
               {OFFICIAL_EDITAL.heading}
             </h1>
             <p className="text-sm text-slate-600 dark:text-slate-400">
-              Tópicos do edital em forma de síntese; confira o texto no PDF oficial. Acompanhe o domínio por tópico, abra o caderno técnico ou dispare simulados vinculados diretamente ao item oficial.
+              Cada tópico traz o texto literal do edital. Acompanhe o domínio por tópico, abra o caderno técnico ou dispare simulados vinculados diretamente ao item oficial.
             </p>
           </div>
 
@@ -472,9 +472,12 @@ export function EditalTreeView({
                                       {item.id}
                                     </span>
                                     <span className="text-sm font-medium text-slate-900 dark:text-slate-100">
-                                      {item.literalText}
+                                      {item.title}
                                     </span>
                                   </div>
+                                  <p className="text-xs leading-relaxed text-slate-600 dark:text-slate-400">
+                                    {item.literalText}
+                                  </p>
                                   <div className="text-xs text-slate-500 dark:text-slate-400">
                                     <span className={statusMeta.textClass}>
                                       {statusMeta.label}
@@ -499,7 +502,7 @@ export function EditalTreeView({
 
                               <div className="flex flex-wrap items-center gap-2 pl-7 lg:pl-0 shrink-0">
                                 <select
-                                  aria-label={`Status do item ${item.literalText}`}
+                                  aria-label={`Status do item ${item.title}`}
                                   value={currentStatus}
                                   onChange={(e) =>
                                     onChangeStatus(

@@ -131,7 +131,7 @@ export function PerformanceDashboardView({
   const reviewQueue = useMemo(() => {
     const queue: {
       itemId: string;
-      literalText: string;
+      title: string;
       reason: string;
       priority: number;
       accuracyPct: number | null;
@@ -158,7 +158,7 @@ export function PerformanceDashboardView({
       if (reasons.length > 0) {
         queue.push({
           itemId: item.id,
-          literalText: item.literalText,
+          title: item.title,
           reason: reasons.join(' · '),
           priority,
           accuracyPct,
@@ -276,7 +276,7 @@ export function PerformanceDashboardView({
                         <span className="font-mono text-xs text-slate-500 dark:text-slate-400 mr-2">
                           {entry.itemId}
                         </span>
-                        {entry.literalText}
+                        {entry.title}
                       </div>
                     </div>
 

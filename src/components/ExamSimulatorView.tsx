@@ -629,7 +629,7 @@ export function ExamSimulatorView({
     } else {
       picked = orderItemTrainingQuestions(matchingPool, quizHistory);
       const it = EDITAL_ITEM_MAP[selectedItemId];
-      label = `Item ${it ? `${it.id} ${it.literalText}` : selectedItemId}${filterSuffix}`;
+      label = `Item ${it ? `${it.id} ${it.title}` : selectedItemId}${filterSuffix}`;
       setIsRealExamMode(false);
     }
 
@@ -815,7 +815,7 @@ export function ExamSimulatorView({
           <span className="font-mono text-sky-600 dark:text-sky-400">
             {q.editalItemId}
           </span>{' '}
-          — {editalItem?.literalText}
+          — {editalItem?.title}
         </div>
 
         <div className="text-xs sm:text-sm text-slate-800 dark:text-slate-200 leading-relaxed">
@@ -970,7 +970,7 @@ export function ExamSimulatorView({
                           <span className="font-mono font-semibold text-sky-600 dark:text-sky-400 mr-1">
                             {itemId}
                           </span>
-                          {item?.literalText}
+                          {item?.title}
                         </span>
                         <BookOpen className="w-3.5 h-3.5 text-slate-400 shrink-0 mt-0.5" />
                       </button>
@@ -1639,7 +1639,7 @@ export function ExamSimulatorView({
                       >
                         {OBJECTIVE_ITEMS.map((item) => (
                           <option key={item.id} value={item.id}>
-                            {item.id} — {item.literalText} ({questionCountByItem[item.id] ?? 0})
+                            {item.id} — {item.title} ({questionCountByItem[item.id] ?? 0})
                           </option>
                         ))}
                       </select>
@@ -1871,7 +1871,7 @@ export function ExamSimulatorView({
                     Edital {currentQ.editalItemId}
                   </span>
                   <span aria-hidden="true"> · </span>
-                  <span>{EDITAL_ITEM_MAP[currentQ.editalItemId]?.literalText}</span>
+                  <span>{EDITAL_ITEM_MAP[currentQ.editalItemId]?.title}</span>
                   <span aria-hidden="true"> · </span>
                   <span>{currentQ.boardStyle}</span>
                 </div>
@@ -2061,14 +2061,14 @@ export function ExamSimulatorView({
             // Agrupamento por Subtópico Exato do Edital
             const subtopicMap = new Map<
               string,
-              { itemId: string; literalText: string; total: number; correct: number }
+              { itemId: string; title: string; total: number; correct: number }
             >();
             for (const q of activeQuestions) {
               const item = EDITAL_ITEM_MAP[q.editalItemId];
               if (!item) continue;
               const prev = subtopicMap.get(item.id) ?? {
                 itemId: item.id,
-                literalText: item.literalText,
+                title: item.title,
                 total: 0,
                 correct: 0,
               };
@@ -2196,7 +2196,7 @@ export function ExamSimulatorView({
                                 {sub.itemId}
                               </span>
                               <span className="text-slate-800 dark:text-slate-200">
-                                {sub.literalText}
+                                {sub.title}
                               </span>
                             </div>
                             <div className="flex items-center gap-2.5 shrink-0">
@@ -2253,7 +2253,7 @@ export function ExamSimulatorView({
                                 Item {q.editalItemId}
                               </span>
                               <span aria-hidden="true"> · </span>
-                              <span>{editalItem?.literalText}</span>
+                              <span>{editalItem?.title}</span>
                             </div>
                             <div className="flex items-center gap-2.5 text-xs font-semibold">
                               <span className="font-mono text-[11px] font-normal px-2 py-0.5 rounded border border-slate-200 dark:border-slate-800 text-slate-500 dark:text-slate-400">
@@ -2366,7 +2366,7 @@ export function ExamSimulatorView({
                   >
                     {OBJECTIVE_ITEMS.map((item) => (
                       <option key={item.id} value={item.id}>
-                        {item.id} — {item.literalText}
+                        {item.id} — {item.title}
                       </option>
                     ))}
                   </select>

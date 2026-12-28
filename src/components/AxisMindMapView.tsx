@@ -317,7 +317,7 @@ export function AxisMindMapView({
                             {item.id}
                           </span>
                           <span className="text-sm font-medium text-slate-900 dark:text-slate-100 leading-snug print:text-black">
-                            {item.literalText}
+                            {item.title}
                           </span>
                         </div>
 
