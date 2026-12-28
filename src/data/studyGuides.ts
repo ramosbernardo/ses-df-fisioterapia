@@ -4,6 +4,7 @@ import { GUIDES_AXIS_8 } from './guides/axis8';
 import { GUIDES_AXIS_9 } from './guides/axis9';
 import { GUIDES_AXIS_10 } from './guides/axis10';
 import { GUIDES_AXIS_11 } from './guides/axis11';
+import { GUIDES_AXIS_12 } from './guides/axis12';
 import { GUIDES_AXIS_13 } from './guides/axis13';
 import { StudyGuide } from '../types/edital';
 
@@ -14,6 +15,7 @@ export const ALL_STUDY_GUIDES: Readonly<Record<string, StudyGuide>> = Object.fre
   ...GUIDES_AXIS_9,
   ...GUIDES_AXIS_10,
   ...GUIDES_AXIS_11,
+  ...GUIDES_AXIS_12,
   ...GUIDES_AXIS_13,
 });
 

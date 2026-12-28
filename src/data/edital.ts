@@ -322,7 +322,7 @@ const RAW_AXES: readonly EditalAxis[] = [
     [
       'Saúde do trabalhador: ergonomia, LER/DORT, ginástica laboral, reabilitação profissional e Política Nacional de Saúde do Trabalhador',
       'Fisioterapia do trabalho e saúde do trabalhador: ergonomia e análise ergonômica do trabalho; doenças e agravos relacionados ao trabalho; distúrbios osteomusculares relacionados ao trabalho (DORT/LER); ginástica laboral; práticas preventivas no ambiente de trabalho; reabilitação profissional; Política Nacional de Saúde do Trabalhador e da Trabalhadora (Portaria GM/MS nº 1.823/2012 e atualizações).',
-      ['ergonomia', 'DORT', 'NR-17'],
+      ['ergonomia', 'DORT', 'saúde do trabalhador'],
     ],
   ]),
   makeAxis(13, 'P2', 'Funcionalidade, gestão, segurança e proteção de dados', [
