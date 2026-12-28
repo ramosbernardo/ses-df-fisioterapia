@@ -1,5 +1,6 @@
 import { EDITAL_ITEM_MAP } from './edital';
 import { GUIDES_AXIS_1 } from './guides/axis1';
+import { GUIDES_AXIS_2 } from './guides/axis2';
 import { GUIDES_AXIS_5 } from './guides/axis5';
 import { GUIDES_AXIS_6 } from './guides/axis6';
 import { GUIDES_AXIS_7 } from './guides/axis7';
@@ -14,6 +15,7 @@ import { StudyGuide } from '../types/edital';
 // Para incluir um eixo: crie src/data/guides/axisN.ts e espalhe-o aqui.
 export const ALL_STUDY_GUIDES: Readonly<Record<string, StudyGuide>> = Object.freeze({
   ...GUIDES_AXIS_1,
+  ...GUIDES_AXIS_2,
   ...GUIDES_AXIS_5,
   ...GUIDES_AXIS_6,
   ...GUIDES_AXIS_7,
