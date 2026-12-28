@@ -22,11 +22,11 @@ Dados reunidos em 28/12/2026 a partir de portais de concursos. Confirme na [pág
 ## O que já tem
 
 - 14 eixos e 57 tópicos, com nome curto e o **texto literal** do edital
-- 164 itens inéditos comentados: 10 por tópico nos eixos 10 e 11 e um por tópico nos demais
+- 204 itens inéditos comentados: pelo menos 10 por tópico nos eixos 9, 10 e 11 e um por tópico nos demais
 - 2 temas de discursiva com espelho
-- 12 cadernos: eixos 10 e 11 completos
+- 16 cadernos: eixos 9, 10 e 11 completos
 
-Faltam 44 cadernos e mais itens na P1 para montar uma prova completa de 120. Os itens foram escritos com IA: confira com a fonte antes de decorar.
+Faltam 40 cadernos e mais itens na P1 para montar uma prova completa de 120. Os itens foram escritos com IA: confira com a fonte antes de decorar.
 
 ## Google AI Studio
 
