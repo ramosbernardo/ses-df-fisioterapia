@@ -257,7 +257,7 @@ export function EditalTreeView({
               type="text"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="Buscar no edital ou verificar se um tema consta no escopo (ex: BGP, LGPD, VLAN, Kubernetes)..."
+              placeholder="Buscar no edital ou verificar se um tema consta no escopo (ex: LGPD, CIF, sarcopenia, desmame)..."
               className="w-full pl-10 pr-4 py-2.5 text-sm rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-sky-500"
             />
           </div>
