@@ -137,7 +137,7 @@ export const GUIDES_AXIS_9: Record<string, StudyGuide> = {
   '9.4': {
     itemId: '9.4',
     highYieldSummary: [
-      'Tecnologia assistiva (Lei nº 13.146/2015, art. 3º, III): produtos, equipamentos, recursos, metodologias, estratégias, práticas e **serviços** que promovem a funcionalidade e a participação da pessoa com deficiência ou mobilidade reduzida, com vistas à autonomia, à independência, à qualidade de vida e à inclusão social. Não se limita a equipamentos.',
+      'Tecnologia assistiva: recursos, equipamentos, estratégias e **serviços** que promovem a funcionalidade, a autonomia e a participação da pessoa com deficiência. Vai do simples (talher engrossado, barra de apoio) ao complexo (cadeira motorizada). Não se limita a equipamentos.',
       'Órtese e prótese: a **órtese** apoia, alinha, protege ou corrige um segmento **existente**. A **prótese** **substitui**, no todo ou em parte, um segmento ausente.',
       'Tipos de órtese: **estática** (imobiliza ou posiciona) e **dinâmica** (permite ou assiste o movimento). Pela região: AFO (tornozelo-pé), KAFO (joelho-tornozelo-pé), HKAFO (com quadril), WHO (punho-mão), TLSO (toracolombossacra).',
       'Biomecânica da órtese: o **sistema de três pontos** aplica uma força de um lado e duas do lado oposto. Quanto maior a área de contato, menor a pressão. Vigiar proeminências ósseas: hiperemia que não some em cerca de 20 a 30 minutos pede ajuste.',
@@ -150,15 +150,12 @@ export const GUIDES_AXIS_9: Record<string, StudyGuide> = {
       'Bengala: usar na mão **oposta** ao membro acometido, avançando junto com ele. A altura acompanha o **trocanter maior** ou a prega do punho, com cotovelo em cerca de `20° a 30°` de flexão.',
       'Muletas e andador: a muleta **axilar** apoia nas **mãos** e no tórax, nunca na axila, com 2 a 3 dedos de folga, pelo risco de lesão nervosa. A **canadense** libera a mão. O **andador** oferece a maior estabilidade, mas a marcha é mais lenta e ruim em escadas.',
       'Escadas: **subir** com o membro bom primeiro, **descer** com o acometido e o apoio primeiro.',
-      'Acessibilidade: é possibilidade de uso com **segurança e autonomia** (Lei nº 13.146/2015, art. 3º, I). O **desenho universal** serve a todos sem adaptação. A **NBR 9050** traz os parâmetros técnicos.',
+      'Acessibilidade: condição para usar espaços, transportes, informações e serviços com **segurança e autonomia**. Na CIF, o ambiente é **facilitador** ou **barreira**: rampa e barra de apoio facilitam, degrau e porta estreita impedem. Avaliar casa, trabalho e trajeto faz parte da reabilitação.',
     ],
     technicalReference: [
-      'NBR 9050, rampas: até 5% para desnível de até 1,50 m | até 6,25% para até 1,00 m | até 8,33% (1:12) para até 0,80 m por segmento',
-      'NBR 9050, portas: vão livre mínimo de 0,80 m | maçaneta do tipo alavanca, entre 0,80 m e 1,10 m de altura',
       'Marcha com muletas: 2 pontos (muleta e membro oposto juntos) | 3 pontos (as duas muletas com o membro acometido) | 4 pontos (cada apoio por vez, mais estável e mais lenta)',
       'Cadeira de rodas, assento: largura do quadril mais cerca de 2,5 cm de cada lado | profundidade até cerca de 5 cm antes da fossa poplítea',
-      'Lei nº 13.146/2015: barreiras urbanísticas, arquitetônicas, nos transportes, nas comunicações e na informação, atitudinais e tecnológicas (art. 3º, IV)',
-      'Lei nº 13.146/2015, art. 74: garante acesso a tecnologia assistiva que maximize autonomia, mobilidade pessoal e qualidade de vida',
+      'CIF, tecnologia como fator ambiental: e115 (uso pessoal na vida diária) | e120 (mobilidade e transporte pessoal)',
     ],
     examTraps: [
       'Órtese **auxilia**, prótese **substitui**. É a troca mais simples e frequente.',
@@ -166,13 +163,13 @@ export const GUIDES_AXIS_9: Record<string, StudyGuide> = {
       'Lesão medular mais **alta** pede encosto mais **alto**. A SESAU-AL 2021 (item 95) inverteu.',
       'Tecnologia assistiva inclui **serviços e estratégias**, e não só produtos.',
       'Descarregar o peso na axila com a muleta pode lesar o nervo **radial** ou o plexo braquial.',
-      'Desenho universal não é adaptação: o projeto já nasce utilizável por todos.',
+      'Boa habilidade na clínica não garante participação: a **barreira do ambiente** pode impedir o uso na vida real.',
     ],
     keyTerms: [
       'AFO: órtese de tornozelo e pé, usada no pé caído.',
       'Tenodese: extensão do punho que fecha os dedos de forma passiva, útil na lesão em C6.',
       'Encaixe: parte da prótese que recebe o coto e transmite as cargas.',
-      'Desenho universal: concepção de produtos e ambientes para uso por todas as pessoas, sem adaptação.',
+      'Autonomia e independência: autonomia é decidir por si. Independência é executar sem ajuda. Uma pode existir sem a outra.',
       'Mobilidade reduzida: dificuldade de movimentação, permanente ou temporária, inclusive de idosos, gestantes e obesos.',
       'Pistonamento: movimento de sobe e desce do coto no encaixe, sinal de suspensão ruim.',
     ],

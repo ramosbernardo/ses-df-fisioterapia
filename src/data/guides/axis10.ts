@@ -82,10 +82,8 @@ export const GUIDES_AXIS_10: Record<string, StudyGuide> = {
       'Escala mMRC de dispneia: 0 (falta de ar só ao exercício intenso) a 4 (falta de ar que impede de sair de casa ou surge ao vestir-se)',
       'Escala de Borg modificada (CR10): 0 (nenhuma) | 3 (moderada) | 5 (forte) | 7 (muito forte) | 10 (máxima)',
       'PImáx / PEmáx (manovacuometria): avaliam força muscular inspiratória e expiratória; valores de referência variam por equação predita (idade/sexo/estatura)',
-      'Oxigenoterapia na exacerbação da DPOC: alvo de SpO2 `88% a 92%`, com oxigênio controlado, para evitar retenção de CO2 e acidose (NICE QS10)',
     ],
     examTraps: [
-      'Na **DPOC**, hiperoxia descontrolada (alvo de SpO2 próximo de 100%) pode agravar a hipercapnia, sobretudo por piora da relação V/Q e efeito Haldane, com participação menor da queda do estímulo hipóxico.',
       'Higiene brônquica **não** é rotina profilática para todos os pacientes sem secreção ou retenção; exige indicação clínica e avaliação pela ausculta.',
       'No pós-operatório de cirurgia cardíaca/abdominal, a **deambulação precoce** e o controle adequado da dor são medidas essenciais contra atelectasias, não bastando exercícios no leito.',
     ],
@@ -225,7 +223,7 @@ export const GUIDES_AXIS_10: Record<string, StudyGuide> = {
   '10.8': {
     itemId: '10.8',
     highYieldSummary: [
-      'Repercussões clínicas e classificação: queimaduras classificam-se pela profundidade (1º grau: epiderme; 2º grau superficial/profundo: derme parcial; 3º grau: espessura total) e extensão (**superfície corporal queimada — SCQ**). Queimaduras extensas induzem resposta hipermetabólica e catabólica intensa com perda rápida de massa muscular e edema.',
+      'Repercussões musculoesqueléticas: dor, edema, imobilidade e resposta catabólica levam a perda rápida de massa e força, rigidez articular e contratura. O risco de retração é maior nas queimaduras **profundas** e nas que cruzam **articulações**.',
       'Repercussões respiratórias: suspeitar de **lesão inalatória** em ambientes fechados, queimadura facial, chamuscamento de vibrissas nasais, escarro carbonáceo ou rouquidão (risco de edema de via aérea e SDRA). Queimaduras **circunferenciais no tórax** podem restringir a expansibilidade torácica e exigir escarotomia.',
       'Posicionamento terapêutico (anticontratura): posicionar sempre no **sentido oposto à posição de conforto/retração cicatricial** (que tende à flexão e adução), desde a fase aguda, com uso criterioso de coxins e órteses.',
       'Prevenção de contraturas e mobilização precoce: iniciar ADM passiva/ativa-assistida e deambulação o mais precocemente possível após estabilidade clínica e analgesia adequada. Quando houver **enxerto cutâneo**, o segmento enxertado permanece temporariamente imobilizado/protegido conforme protocolo da equipe cirúrgica (enxerto sobre articulação: pausa em torno de 4 a 5 dias naquele segmento, enquanto o restante do corpo segue em exercício). Em enxerto de membro inferior, revisões favorecem deambular cedo, com evidência ainda fraca.',
@@ -234,8 +232,6 @@ export const GUIDES_AXIS_10: Record<string, StudyGuide> = {
       'Reabilitação funcional e reintegração às AVDs: integrar treino de transferências, preensão, marcha, retorno ao trabalho/escola e adaptação psicossocial, reavaliando periodicamente ADM e características cicatriciais (ex.: Escala de Vancouver).',
     ],
     technicalReference: [
-      'Regra dos 9 de Wallace (adulto): cabeça e pescoço `9%` | cada MMSS `9%` | tronco anterior `18%` | tronco posterior `18%` | cada MMII `18%` | períneo `1%`',
-      'Em crianças: usar tabela de **Lund-Browder** (cabeça representa maior % da SCQ que no adulto)',
       'Posição anticontratura — cabeça/pescoço: extensão neutra (sem travesseiro alto) | axila: abdução de `90°` | cotovelo: extensão',
       'Posição anticontratura — punho/mão: queimadura dorsal: punho em extensão (até `30°–40°`), MCF em flexão (`60°–80°`), IF em extensão (`posição intrínseca plus/segura`) e polegar abduzido; os ângulos variam entre os guias | queimadura palmar: punho, MCF e dedos em extensão',
       'Posição anticontratura — MMII: quadril estendido e levemente abduzido | joelho estendido | tornozelo em dorsiflexão neutra (`90°`)',
@@ -251,7 +247,7 @@ export const GUIDES_AXIS_10: Record<string, StudyGuide> = {
       'Cicatriz hipertrófica vs. queloide: a hipertrófica permanece restrita aos limites da lesão original; o queloide ultrapassa esses limites.',
       'Malha compressiva: vestimenta sob medida que exerce pressão contínua sobre a pele já epitelizada, iniciada o quanto antes após o fechamento da ferida e mantida cerca de 23 h por dia, para reduzir hipertrofia.',
       'Posição intrínseca plus (de segurança): posição da mão que preserva o comprimento dos ligamentos colaterais das MCF e IF.',
-      'SCQ (superfície corporal queimada): percentual estimado da área corporal acometida por queimaduras de 2º e 3º graus (1º grau geralmente não entra no cálculo hídrico).',
+      'Contratura cicatricial: encurtamento da pele e dos tecidos próximos pela retração da cicatriz, com perda de amplitude.',
     ],
   },
 };
