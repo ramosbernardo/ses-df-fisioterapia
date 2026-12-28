@@ -1,14 +1,13 @@
-// Sincronização do progresso com o Supabase (Auth por link mágico + tabela study_progress_ses_df).
+// Sincronização do progresso com o Supabase (Auth por link mágico + tabela study_progress).
 // Implementado com fetch puro, sem dependências extras.
 // A chave abaixo é a chave PUBLICÁVEL do projeto: pode ficar no front-end.
 // A proteção dos dados é feita pelas políticas RLS da tabela (cada usuário só acessa a própria linha).
 
-export const SUPABASE_URL = 'https://ghfowqypszdnljhotcrn.supabase.co';
-export const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_Sqh6xSw7aDP8iWb3agOzLA_RCmk2Cl3';
+export const SUPABASE_URL = 'https://jdkarvoduxbfszwqlpqt.supabase.co';
+export const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_YoulHzdMG2druJxEfdK5vw_Osybf2vy';
 
 const SESSION_KEY = 'ses_df_fisio_cloud_session_v1';
-// Tabela própria deste app (o app do SARAH usa study_progress no mesmo projeto).
-const PROGRESS_TABLE = 'study_progress_ses_df';
+const PROGRESS_TABLE = 'study_progress';
 
 export interface CloudSession {
   readonly accessToken: string;

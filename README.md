@@ -1,6 +1,6 @@
 # SES-DF Fisioterapia
 
-App de estudo para o concurso da SES-DF, cargo Especialista em Saúde – Fisioterapeuta (Cebraspe). Usa a mesma base do [app do SARAH](https://github.com/ramosbernardo/Infra), adaptada para Certo/Errado.
+App de estudo para o concurso da SES-DF, cargo Especialista em Saúde – Fisioterapeuta (Cebraspe).
 
 **Site:** https://ramosbernardo.github.io/ses-df-fisioterapia/
 
@@ -39,9 +39,9 @@ Se houver conflito, mantenha a versão do GitHub em `vite.config.ts` e `.github/
 
 ## Supabase
 
-O progresso fica na tabela `study_progress_ses_df`, no mesmo projeto do app do SARAH. O login é por link enviado por e-mail, e cada pessoa só acessa a própria linha.
+Projeto exclusivo deste app: `estudos-ses-df-fisioterapia`. O progresso fica na tabela `study_progress`. O login é por link enviado por e-mail, e cada pessoa só acessa a própria linha.
 
-Para o link abrir este app, inclua a URL do site em **Authentication → URL Configuration → Redirect URLs**.
+Para o link abrir este app, em **Authentication → URL Configuration**, coloque a URL do site em **Site URL** e também em **Redirect URLs**.
 
 A chave em `src/lib/cloudSync.ts` é a publicável. Nunca coloque a `service_role` no repositório, que é público.
 
