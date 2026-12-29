@@ -37,6 +37,7 @@ export const GUIDES_AXIS_2: Record<string, StudyGuide> = {
       'Os princípios do art. 19 vão **além** dos cinco da Constituição.',
       'Função de confiança é só para servidor **efetivo**. Cargo em comissão pode ser de quem não é.',
       'A responsabilidade do **agente** exige dolo ou culpa.',
+      'Acumulação de professor: a LODF fala em cargo **técnico ou científico**. A Constituição, desde a EC nº 138/2025, admite professor com outro cargo **de qualquer natureza** (CF, art. 37, XVI, b). Veja qual norma o item cita.',
       'Plebiscito é consulta **antes** da decisão. Referendo, **depois**.',
     ],
     keyTerms: [

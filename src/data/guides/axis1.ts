@@ -47,7 +47,7 @@ export const GUIDES_AXIS_1: Record<string, StudyGuide> = {
     itemId: '1.2',
     highYieldSummary: [
       'Acento nas oxítonas: levam acento as terminadas em **a, e, o, em, ens**, com ou sem s: “sofá”, “café”, “avó”, “também”, “parabéns”.',
-      'Acento nas paroxítonas: levam acento as que **não** terminam como as oxítonas acentuadas: “fácil”, “hífen”, “tórax”, “órgão”, “bíceps”. Também as terminadas em **ditongo**: “série”, “água”.',
+      'Acento nas paroxítonas: levam acento as que **não** terminam como as oxítonas acentuadas: “fácil”, “hífen”, “tórax”, “órgão”, “bíceps”. Também as terminadas em **ditongo**: “série”, “água”. **Sem** acento: as terminadas em a, e, o, em, ens e am, como “casa”, “jovem”, “hifens” e “falam”.',
       'Acento nas proparoxítonas: **todas** são acentuadas: “médico”, “clínica”, “patológico”.',
       'Hiato com i e u: recebem acento quando ficam **sozinhos** na sílaba ou com s: “saúde”, “saída”, “egoísta”. Não recebem antes de **nh**: “rainha”.',
       'Ditongos ei e oi: perderam o acento nas **paroxítonas**: “ideia”, “joia”, “heroico”. Mantêm nas oxítonas: “herói”, “papéis”.',
