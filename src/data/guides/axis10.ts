@@ -15,6 +15,7 @@ export const GUIDES_AXIS_10: Record<string, StudyGuide> = {
       'Hanseníase: atuação central na **prevenção de incapacidades** e na avaliação neurológica simplificada (inspeção, palpação de nervos periféricos, força muscular e sensibilidade com monofilamentos de Semmes-Weinstein) dos nervos facial, trigêmeo, ulnar, mediano, radial, fibular comum e tibial posterior, além de autocuidado, órteses, adaptações de calçados e classificação do Grau de Incapacidade Física (GIF 0, 1 e 2) conforme o formulário de avaliação neurológica simplificada do Ministério da Saúde.',
     ],
     technicalReference: [
+      'Ligamento cruzado anterior: Lachman (joelho a 20°–30° de flexão) e gaveta anterior (cerca de 90°) avaliam o deslocamento da tíbia para a frente',
       'Lesões musculares/ligamentares: Grau I (estiramento/ruptura mínima) | Grau II (ruptura parcial) | Grau III (ruptura total)',
       'Osteoartrite vs. Artrite Reumatoide: rigidez matinal < 30 min (degenerativa) | > 30–60 min e melhora com movimento (inflamatória). É apoio ao raciocínio: isolada, a duração discrimina mal',
       'Classificação IASP da dor: nociceptiva (dano tecidual) | neuropática (lesão/doença somatossensorial) | nociplástica (nocicepção alterada sem lesão evidente)',
