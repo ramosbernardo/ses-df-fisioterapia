@@ -149,7 +149,7 @@ export const GUIDES_AXIS_7: Record<string, StudyGuide> = {
     technicalReference: [
       'Relatório: descreve | laudo: avalia e conclui | parecer: opina com fundamento',
       'Prontuário: guarda mínima de 5 anos a contar do último registro (Resolução COFFITO nº 414/2012)',
-      'Taxa = casos ÷ total de expostos no período × 100 | média de atendimentos = atendimentos ÷ número de profissionais',
+      'Taxa = casos ÷ total de expostos no período × 100 | média por profissional = atendimentos ÷ número de profissionais | média por paciente = atendimentos ÷ número de pacientes',
       'Identificação do profissional: nome completo, número no CREFITO, assinatura e data',
     ],
     examTraps: [
