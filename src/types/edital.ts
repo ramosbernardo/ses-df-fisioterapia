@@ -106,6 +106,11 @@ export interface DiscursiveCriteriaConfig {
   readonly items: readonly DiscursiveCriterion[];
 }
 
+export interface DiscursiveSource {
+  readonly label: string;
+  readonly url: string;
+}
+
 export interface DiscursiveCase {
   readonly id: string;
   readonly title: string;
@@ -118,6 +123,7 @@ export interface DiscursiveCase {
   readonly criterios: DiscursiveCriteriaConfig;
   readonly estruturaSugerida: readonly string[];
   readonly errosComuns: readonly string[];
+  readonly fontes: readonly DiscursiveSource[];
 }
 
 export interface DiscursiveAttemptRecord {

@@ -768,7 +768,7 @@ export function ExamSimulatorView({
     // Nota = NC − 6 × NE ÷ TL (negativa vira zero)
     const desconto = activeDraftLines > 0 ? (6 * activeLanguageErrors) / activeDraftLines : 0;
     return {
-      conteudo: Number(conteudo.toFixed(1)),
+      conteudo: Number(conteudo.toFixed(2)),
       desconto: Number(desconto.toFixed(2)),
       total: Number(Math.max(0, conteudo - desconto).toFixed(2)),
     };
@@ -991,7 +991,7 @@ export function ExamSimulatorView({
 
               {/* Comandos A, B, (C) */}
               <div className="space-y-2.5">
-                {activeCase.subtasks.map((sub) => (
+                {activeCase.subtasks.map((sub, idx) => (
                   <div
                     key={sub.letter}
                     className="p-3.5 rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-950/50 text-xs sm:text-sm text-slate-800 dark:text-slate-200 leading-relaxed flex items-start gap-2.5"
@@ -999,7 +999,17 @@ export function ExamSimulatorView({
                     <span className="font-mono font-bold text-sky-700 dark:text-sky-400 shrink-0">
                       {sub.letter})
                     </span>
-                    <span>{sub.prompt}</span>
+                    <span>
+                      {sub.prompt}{' '}
+                      <span className="whitespace-nowrap text-slate-500 dark:text-slate-400">
+                        [valor:{' '}
+                        {(
+                          activeCase.criterios.items.find((cr) => cr.id === `c${idx + 1}`)
+                            ?.maxPoints ?? 0
+                        ).toLocaleString('pt-BR', { minimumFractionDigits: 2 })}{' '}
+                        pontos]
+                      </span>
+                    </span>
                   </div>
                 ))}
               </div>
@@ -1213,6 +1223,27 @@ export function ExamSimulatorView({
                   </div>
                 </div>
 
+                {/* Fontes do tema */}
+                <div className="border border-slate-200 dark:border-slate-800 rounded-xl bg-white dark:bg-slate-900 p-6 space-y-2">
+                  <h2 className="text-xs font-semibold text-slate-900 dark:text-slate-100">
+                    Fontes do tema
+                  </h2>
+                  <ul className="space-y-1.5 text-xs">
+                    {activeCase.fontes.map((fonte) => (
+                      <li key={fonte.url}>
+                        <a
+                          href={fonte.url}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="text-sky-700 dark:text-sky-400 underline underline-offset-2 break-words"
+                        >
+                          {fonte.label}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
                 {/* Autoavaliação Interativa por Critérios (0 a 30 pontos) */}
                 <div className="border border-sky-200 dark:border-sky-900/70 rounded-xl bg-white dark:bg-slate-900 p-6 space-y-5">
                   <div className="flex flex-wrap items-center justify-between gap-3">
@@ -1224,7 +1255,7 @@ export function ExamSimulatorView({
                         Autoavaliação Pontuada (0 a 30 pontos)
                       </h2>
                     </div>
-                    <div className="flex items-center gap-3 font-mono text-xs tabular-nums">
+                    <div className="flex flex-wrap items-center gap-3 font-mono text-xs tabular-nums">
                       <span className="px-2.5 py-1 rounded border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300">
                         Conteúdo: {activeScoreSummary.conteudo}/{activeCase.criterios.conteudoMax}
                       </span>
@@ -1275,7 +1306,7 @@ export function ExamSimulatorView({
                               type="range"
                               min={0}
                               max={cr.maxPoints}
-                              step={0.5}
+                              step={0.25}
                               value={val}
                               aria-label={`Nota para ${cr.label}`}
                               onChange={(e) => {
@@ -1314,7 +1345,7 @@ export function ExamSimulatorView({
                                     ...prev,
                                     [activeCase.id]: {
                                       ...(prev[activeCase.id] ?? {}),
-                                      [cr.id]: Number((cr.maxPoints / 2).toFixed(1)),
+                                      [cr.id]: Number((cr.maxPoints / 2).toFixed(2)),
                                     },
                                   }))
                                 }
