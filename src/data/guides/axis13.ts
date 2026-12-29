@@ -233,6 +233,7 @@ export const GUIDES_AXIS_13: Record<string, StudyGuide> = {
       'LGPD: controlador (decide) | operador (trata em nome dele) | encarregado (canal com titular e ANPD)',
     ],
     examTraps: [
+      'Luvas **não** substituem a higienização das mãos, feita antes de calçá-las e depois de retirá-las.',
       'Todo evento adverso é incidente, mas **nem todo** incidente é evento adverso: pode não haver dano.',
       'A **N95** é do profissional. O paciente com tuberculose usa máscara **cirúrgica** fora do quarto.',
       'O consentimento **não** é a única base para tratar dado de saúde.',
