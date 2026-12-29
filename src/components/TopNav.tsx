@@ -1,4 +1,4 @@
-import { Cloud, CloudOff, Menu, X } from 'lucide-react';
+import { Cloud, CloudOff, Menu, Moon, Sun, X } from 'lucide-react';
 import type { CloudStatus } from '../hooks/useStudyStore';
 import { useState } from 'react';
 
@@ -9,6 +9,8 @@ interface TopNavProps {
   onSelectTab: (tab: AppTab) => void;
   onStartQuickExam: () => void;
   cloudStatus?: CloudStatus;
+  theme: 'light' | 'dark';
+  onToggleTheme: () => void;
 }
 
 const NAV_ITEMS: { id: AppTab; label: string }[] = [
@@ -27,7 +29,7 @@ const CLOUD_META: Record<CloudStatus, { label: string; cls: string }> = {
   erro: { label: 'Erro na sincronização', cls: 'text-rose-500' },
 };
 
-export function TopNav({ activeTab, onSelectTab, onStartQuickExam, cloudStatus }: TopNavProps) {
+export function TopNav({ activeTab, onSelectTab, onStartQuickExam, cloudStatus, theme, onToggleTheme }: TopNavProps) {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   return (
@@ -123,6 +125,17 @@ export function TopNav({ activeTab, onSelectTab, onStartQuickExam, cloudStatus }
               </button>
             );
           })}
+          <button
+            type="button"
+            onClick={() => {
+              onToggleTheme();
+              setMobileOpen(false);
+            }}
+            className="w-full flex items-center gap-2 px-3 py-2.5 text-sm font-medium rounded-lg text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-900 transition-colors"
+          >
+            {theme === 'dark' ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
+            {theme === 'dark' ? 'Tema claro' : 'Tema escuro'}
+          </button>
           <button
             type="button"
             onClick={() => {
